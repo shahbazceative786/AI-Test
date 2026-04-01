@@ -1,0 +1,78 @@
+import { NewsItem } from '@/types';
+
+export const news: NewsItem[] = [
+  {
+    id: '1',
+    title: 'Claude 3.5 Sonnet Released with Improved Reasoning',
+    excerpt: 'Anthropic announces Claude 3.5 Sonnet with significant improvements in coding and reasoning tasks, setting new benchmarks.',
+    date: '2024-06-20',
+    source: 'Anthropic Blog',
+    url: '#',
+    category: 'Release',
+  },
+  {
+    id: '2',
+    title: 'GPT-4o Gets Real-Time Voice and Vision Capabilities',
+    excerpt: 'OpenAI introduces real-time multimodal capabilities to GPT-4o, enabling natural voice conversations with visual understanding.',
+    date: '2024-05-13',
+    source: 'OpenAI',
+    url: '#',
+    category: 'Release',
+  },
+  {
+    id: '3',
+    title: 'Google Gemini 1.5 Pro Now Available with 1M Context',
+    excerpt: 'Google releases Gemini 1.5 Pro with unprecedented 1 million token context window for enterprise users.',
+    date: '2024-05-14',
+    source: 'Google AI',
+    url: '#',
+    category: 'Release',
+  },
+  {
+    id: '4',
+    title: 'Meta Llama 3 Sets New Open-Source Benchmarks',
+    excerpt: 'Meta\'s Llama 3 models achieve GPT-4 level performance in open-source, available for commercial use.',
+    date: '2024-04-18',
+    source: 'Meta AI',
+    url: '#',
+    category: 'Release',
+  },
+  {
+    id: '5',
+    title: 'AI Model Comparison: Cost vs Performance Analysis',
+    excerpt: 'New industry report compares leading AI models on cost-effectiveness and performance metrics.',
+    date: '2024-06-15',
+    source: 'AI Research Weekly',
+    url: '#',
+    category: 'Analysis',
+  },
+  {
+    id: '6',
+    title: 'Mistral AI Raises €600M Series B Funding',
+    excerpt: 'European AI startup Mistral AI secures major funding round to compete with OpenAI and Anthropic.',
+    date: '2024-06-10',
+    source: 'TechCrunch',
+    url: '#',
+    category: 'Business',
+  },
+  {
+    id: '7',
+    title: 'New Study: AI Models Show Varying Safety Levels',
+    excerpt: 'Comprehensive safety analysis reveals significant differences in AI model behaviors and guardrails.',
+    date: '2024-06-08',
+    source: 'AI Safety Institute',
+    url: '#',
+    category: 'Research',
+  },
+  {
+    id: '8',
+    title: 'Best Practices for Enterprise AI Deployment',
+    excerpt: 'Industry leaders share insights on deploying AI models in production environments securely.',
+    date: '2024-06-05',
+    source: 'Enterprise AI',
+    url: '#',
+    category: 'Guide',
+  },
+];
+
+export const trendingNews = news.slice(0, 5);

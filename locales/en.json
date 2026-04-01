@@ -1,0 +1,227 @@
+{
+  "common": {
+    "appName": "NexusAI",
+    "loading": "Loading...",
+    "error": "An error occurred",
+    "success": "Success!",
+    "submit": "Submit",
+    "cancel": "Cancel",
+    "save": "Save",
+    "delete": "Delete",
+    "edit": "Edit",
+    "view": "View",
+    "search": "Search",
+    "filter": "Filter",
+    "sort": "Sort",
+    "all": "All",
+    "none": "None"
+  },
+  "nav": {
+    "chatHub": "Chat Hub",
+    "marketplace": "Marketplace",
+    "discover": "Discover New",
+    "agents": "Agents",
+    "signIn": "Sign In",
+    "getStarted": "Get Started",
+    "language": "Language"
+  },
+  "hero": {
+    "title": "Find the Perfect",
+    "titleHighlight": "AI Model",
+    "subtitle": "Compare 150+ AI models from 25+ labs. Discover pricing, features, and use cases to make informed decisions.",
+    "exploreModels": "Explore Models",
+    "comparePricing": "Compare Pricing"
+  },
+  "stats": {
+    "models": "AI Models",
+    "labs": "AI Labs",
+    "comparisons": "Comparisons",
+    "useCases": "Use Cases"
+  },
+  "models": {
+    "featured": "Featured AI Models",
+    "subtitle": "Discover the most powerful AI models from leading labs",
+    "viewDetails": "View Details",
+    "viewAll": "View All Models",
+    "featured": "Featured",
+    "all": "All"
+  },
+  "labs": {
+    "title": "AI Labs",
+    "subtitle": "Leading research organizations building the future of AI",
+    "visitWebsite": "Visit Website",
+    "models": "models"
+  },
+  "comparison": {
+    "title": "Model Comparison",
+    "subtitle": "Compare pricing and features across top AI models",
+    "model": "Model",
+    "lab": "Lab",
+    "inputPrice": "Input Price",
+    "outputPrice": "Output Price",
+    "context": "Context",
+    "features": "Features"
+  },
+  "news": {
+    "title": "Trending AI News",
+    "subtitle": "Stay updated with the latest developments in AI",
+    "source": "Source"
+  },
+  "budget": {
+    "title": "Filter by Budget",
+    "subtitle": "Find models that fit your budget",
+    "free": "Free",
+    "budget": "Budget-Friendly",
+    "standard": "Standard",
+    "premium": "Premium",
+    "enterprise": "Enterprise"
+  },
+  "useCases": {
+    "title": "Browse by Use Case",
+    "subtitle": "Find AI models optimized for your specific needs",
+    "coding": "Coding & Development",
+    "writing": "Content Writing",
+    "analysis": "Data Analysis",
+    "research": "Research",
+    "chat": "Conversational AI",
+    "enterprise": "Enterprise"
+  },
+  "features": {
+    "guidedDiscovery": {
+      "title": "Guided Discovery Chat",
+      "description": "Not sure which model to choose? Our AI-powered chatbot will ask you questions about your needs and recommend the perfect model.",
+      "features": ["Interactive questionnaire", "Personalized recommendations", "Side-by-side comparisons"],
+      "cta": "Start Discovery"
+    },
+    "agentBuilder": {
+      "title": "Agent Builder",
+      "description": "Create custom AI agents by combining multiple models. Design workflows, configure prompts, and build powerful AI solutions without coding.",
+      "features": ["Visual workflow builder", "Multi-model orchestration", "Custom prompt templates"],
+      "cta": "Build Agent"
+    }
+  },
+  "newsletter": {
+    "title": "Stay Updated",
+    "subtitle": "Get the latest AI model releases, pricing updates, and industry news delivered to your inbox.",
+    "placeholder": "Enter your email",
+    "subscribe": "Subscribe",
+    "success": "Successfully subscribed!",
+    "privacy": "No spam, ever. Unsubscribe anytime."
+  },
+  "auth": {
+    "signIn": {
+      "title": "Welcome back",
+      "subtitle": "Sign in to your NexusAI account",
+      "email": "Email address",
+      "password": "Password",
+      "rememberMe": "Remember me",
+      "forgotPassword": "Forgot password?",
+      "signIn": "Sign In",
+      "orContinue": "or continue with",
+      "noAccount": "Don't have an account?",
+      "signUp": "Sign up"
+    },
+    "signUp": {
+      "title": "Create your account",
+      "subtitle": "Get started with NexusAI today",
+      "fullName": "Full name",
+      "email": "Email address",
+      "password": "Password",
+      "confirmPassword": "Confirm password",
+      "agreeTerms": "I agree to the",
+      "terms": "Terms of Service",
+      "and": "and",
+      "privacy": "Privacy Policy",
+      "getStarted": "Get Started",
+      "orContinue": "or continue with",
+      "haveAccount": "Already have an account?",
+      "signIn": "Sign in"
+    },
+    "social": {
+      "google": "Google",
+      "github": "GitHub",
+      "microsoft": "Microsoft"
+    }
+  },
+  "dashboard": {
+    "title": "Chat Hub",
+    "selectModel": "Select a Model",
+    "selectModelDesc": "Choose a model from the sidebar to start chatting",
+    "newChat": "New Chat",
+    "models": "Models",
+    "available": "available",
+    "searchModels": "Search models...",
+    "startConversation": "Start a conversation",
+    "typeMessage": "Type a message...",
+    "send": "Send",
+    "copy": "Copy",
+    "regenerate": "Regenerate",
+    "thinking": "Thinking...",
+    "sessionStats": "This Session",
+    "messages": "Messages",
+    "tokensUsed": "Tokens Used",
+    "estimatedCost": "Estimated Cost"
+  },
+  "marketplace": {
+    "title": "AI Model Marketplace",
+    "subtitle": "Browse, compare, and choose the perfect AI model for your needs",
+    "search": "Search models by name, lab, or features...",
+    "filters": "Filters",
+    "compare": "Compare",
+    "showing": "Showing",
+    "of": "of",
+    "models": "models",
+    "try": "Try Model",
+    "addToCompare": "Add to compare",
+    "removeFromCompare": "Remove from compare",
+    "exportComparison": "Export Comparison",
+    "pricing": "Pricing",
+    "bestFor": "Best For",
+    "features": "Features",
+    "description": "Description",
+    "status": "Status"
+  },
+  "discover": {
+    "title": "Discover New",
+    "subtitle": "Explore the latest AI models and innovations",
+    "featured": "Featured Models",
+    "newReleases": "New Releases",
+    "trending": "Trending",
+    "comingSoon": "Coming Soon"
+  },
+  "agents": {
+    "title": "AI Agents",
+    "subtitle": "Pre-built AI agents for common tasks",
+    "categories": {
+      "coding": "Coding Assistants",
+      "writing": "Content Writers",
+      "analysis": "Data Analysts",
+      "research": "Research Helpers",
+      "customer": "Customer Support",
+      "marketing": "Marketing Tools"
+    },
+    "createAgent": "Create Agent",
+    "useAgent": "Use Agent",
+    "popular": "Popular Agents",
+    "myAgents": "My Agents"
+  },
+  "footer": {
+    "product": "Product",
+    "resources": "Resources",
+    "company": "Company",
+    "legal": "Legal",
+    "documentation": "Documentation",
+    "api": "API",
+    "blog": "Blog",
+    "changelog": "Changelog",
+    "about": "About",
+    "careers": "Careers",
+    "contact": "Contact",
+    "press": "Press",
+    "privacy": "Privacy",
+    "terms": "Terms",
+    "cookies": "Cookies",
+    "madeWith": "Made with ❤️ for the AI community",
+    "copyright": "© {year} NexusAI. All rights reserved."
+  }
+}

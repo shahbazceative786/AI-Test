@@ -1,0 +1,76 @@
+{
+  "common": {
+    "appName": "NexusAI",
+    "loading": "Cargando...",
+    "error": "Ocurrió un error",
+    "success": "¡Éxito!",
+    "submit": "Enviar",
+    "cancel": "Cancelar",
+    "save": "Guardar",
+    "delete": "Eliminar",
+    "edit": "Editar",
+    "view": "Ver",
+    "search": "Buscar",
+    "filter": "Filtrar",
+    "sort": "Ordenar",
+    "all": "Todos",
+    "none": "Ninguno"
+  },
+  "nav": {
+    "chatHub": "Chat Hub",
+    "marketplace": "Marketplace",
+    "discover": "Descubrir",
+    "agents": "Agentes",
+    "signIn": "Iniciar Sesión",
+    "getStarted": "Comenzar",
+    "language": "Idioma"
+  },
+  "hero": {
+    "title": "Encuentra el",
+    "titleHighlight": "Modelo IA Perfecto",
+    "subtitle": "Compara más de 150 modelos de IA de más de 25 laboratorios. Descubre precios, características y casos de uso.",
+    "exploreModels": "Explorar Modelos",
+    "comparePricing": "Comparar Precios"
+  },
+  "stats": {
+    "models": "Modelos de IA",
+    "labs": "Laboratorios de IA",
+    "comparisons": "Comparaciones",
+    "useCases": "Casos de Uso"
+  },
+  "auth": {
+    "signIn": {
+      "title": "Bienvenido de nuevo",
+      "subtitle": "Inicia sesión en tu cuenta NexusAI",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "rememberMe": "Recordarme",
+      "forgotPassword": "¿Olvidaste tu contraseña?",
+      "signIn": "Iniciar Sesión",
+      "orContinue": "o continúa con",
+      "noAccount": "¿No tienes una cuenta?",
+      "signUp": "Regístrate"
+    },
+    "signUp": {
+      "title": "Crea tu cuenta",
+      "subtitle": "Comienza con NexusAI hoy",
+      "fullName": "Nombre completo",
+      "email": "Correo electrónico",
+      "password": "Contraseña",
+      "confirmPassword": "Confirmar contraseña",
+      "agreeTerms": "Acepto los",
+      "terms": "Términos de Servicio",
+      "and": "y",
+      "privacy": "Política de Privacidad",
+      "getStarted": "Comenzar",
+      "orContinue": "o continúa con",
+      "haveAccount": "¿Ya tienes una cuenta?",
+      "signIn": "Inicia sesión"
+    },
+    "social": {
+      "google": "Google",
+      "github": "GitHub",
+      "microsoft": "Microsoft"
+    }
+  }
+}

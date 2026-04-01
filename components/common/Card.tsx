@@ -33,7 +33,7 @@ const Card = forwardRef<HTMLDivElement, CardProps>(
           return {
             background: (theme: { palette: { mode: string } }) =>
               theme.palette.mode === 'light'
-                ? 'linear-gradient(135deg, #f5f7fa 0%, #e4e8eb 100%)'
+                ? 'linear-gradient(135deg, #fff2e9 0%, #e9fff6 100%)'
                 : 'linear-gradient(135deg, #1e293b 0%, #334155 100%)',
           };
         default:

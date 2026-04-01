@@ -88,7 +88,7 @@ export default function SidebarModelsList({
               width: 32,
               height: 32,
               borderRadius: 2,
-              background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+              background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
               display: 'flex',
               alignItems: 'center',
               justifyContent: 'center',
@@ -188,11 +188,11 @@ export default function SidebarModelsList({
                   borderRadius: 2,
                   transition: 'all 0.2s ease',
                   '&.Mui-selected': {
-                    bgcolor: 'primary.50',
+                    bgcolor: '#fff1ea',
                     borderLeft: '3px solid',
                     borderColor: 'primary.main',
                     '&:hover': {
-                      bgcolor: 'primary.100',
+                      bgcolor: '#ffe7db',
                     },
                     '& .MuiListItemIcon-root': {
                       color: 'primary.main',

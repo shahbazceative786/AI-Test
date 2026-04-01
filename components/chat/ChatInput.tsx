@@ -80,7 +80,7 @@ export default function ChatInput({
                   fontSize: '0.75rem',
                   cursor: 'pointer',
                   '&:hover': {
-                    bgcolor: 'primary.50',
+                    bgcolor: '#fff1ea',
                     color: 'primary.main',
                   },
                 }}
@@ -97,6 +97,8 @@ export default function ChatInput({
           type="file"
           ref={fileInputRef}
           onChange={handleFileSelect}
+          aria-label="Attach a file"
+          title="Attach a file"
           style={{ display: 'none' }}
           accept="image/*,.pdf,.txt"
         />
@@ -134,7 +136,7 @@ export default function ChatInput({
               },
               '&.Mui-focused': {
                 bgcolor: 'white',
-                boxShadow: '0 0 0 3px rgba(124, 58, 237, 0.1)',
+                boxShadow: '0 0 0 3px rgba(255, 107, 61, 0.14)',
               },
             },
           }}
@@ -154,7 +156,7 @@ export default function ChatInput({
               transition: 'all 0.2s ease',
               '&:hover': {
                 bgcolor: 'primary.dark',
-                transform: 'scale(1.05)',
+                transform: 'scale(1.05) translateY(-1px)',
               },
               '&:disabled': {
                 bgcolor: 'grey.200',

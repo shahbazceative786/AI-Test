@@ -104,7 +104,7 @@ export default function Header({ onSignIn, onSignUp }: HeaderProps) {
           sx={{
             borderRadius: 2,
             py: 1,
-            background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+            background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
           }}
         >
           {t('nav.getStarted')}
@@ -145,10 +145,11 @@ export default function Header({ onSignIn, onSignUp }: HeaderProps) {
                 width: 36,
                 height: 36,
                 borderRadius: 2,
-                background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+                background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
+                boxShadow: '0 10px 22px rgba(255, 107, 61, 0.35)',
               }}
             >
               <SmartToyIcon sx={{ color: 'white', fontSize: 20 }} />
@@ -220,11 +221,11 @@ export default function Header({ onSignIn, onSignUp }: HeaderProps) {
                     fontWeight: 600,
                     px: 3,
                     borderRadius: 2,
-                    background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
-                    boxShadow: '0 2px 8px rgba(124, 58, 237, 0.25)',
+                    background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
+                    boxShadow: '0 10px 22px rgba(255, 107, 61, 0.32)',
                     '&:hover': {
-                      background: 'linear-gradient(135deg, #6d28d9 0%, #5b21b6 100%)',
-                      boxShadow: '0 4px 12px rgba(124, 58, 237, 0.35)',
+                      background: 'linear-gradient(135deg, #e5552b 0%, #cc4318 100%)',
+                      boxShadow: '0 14px 28px rgba(255, 107, 61, 0.38)',
                     },
                   }}
                 >

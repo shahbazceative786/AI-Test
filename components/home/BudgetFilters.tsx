@@ -45,6 +45,9 @@ export default function BudgetFilters() {
                 fontSize: '0.9rem',
                 fontWeight: selectedBudget === budget.id ? 600 : 400,
                 transition: 'all 0.2s ease-in-out',
+                borderRadius: 99,
+                borderColor: selectedBudget === budget.id ? 'primary.main' : 'divider',
+                bgcolor: selectedBudget === budget.id ? 'rgba(255,107,61,0.08)' : 'transparent',
                 '&:hover': {
                   transform: 'translateY(-2px)',
                 },

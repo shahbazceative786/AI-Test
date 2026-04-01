@@ -21,7 +21,7 @@ export default function Hero() {
         overflow: 'hidden',
         pt: { xs: 8, md: 12 },
         pb: { xs: 8, md: 12 },
-        background: 'linear-gradient(180deg, #fafbfc 0%, #f5f3ff 50%, #ede9fe 100%)',
+        background: 'linear-gradient(180deg, #fffaf6 0%, #fff3ea 46%, #fff0e6 100%)',
       }}
     >
       {/* Background decoration */}
@@ -33,8 +33,9 @@ export default function Hero() {
           width: '500px',
           height: '500px',
           borderRadius: '50%',
-          background: 'linear-gradient(135deg, rgba(124, 58, 237, 0.1) 0%, rgba(109, 40, 217, 0.1) 100%)',
+          background: 'linear-gradient(135deg, rgba(255, 107, 61, 0.2) 0%, rgba(229, 85, 43, 0.12) 100%)',
           filter: 'blur(60px)',
+          animation: 'floatSlow 7s ease-in-out infinite',
         }}
       />
       <Box
@@ -45,8 +46,9 @@ export default function Hero() {
           width: '400px',
           height: '400px',
           borderRadius: '50%',
-          background: 'linear-gradient(135deg, rgba(236, 72, 153, 0.1) 0%, rgba(124, 58, 237, 0.1) 100%)',
+          background: 'linear-gradient(135deg, rgba(22, 199, 154, 0.18) 0%, rgba(255, 107, 61, 0.1) 100%)',
           filter: 'blur(60px)',
+          animation: 'floatSlow 9s ease-in-out infinite',
         }}
       />
 
@@ -65,7 +67,7 @@ export default function Hero() {
               border: '1px solid',
               borderColor: 'divider',
               mb: 3,
-              boxShadow: '0 2px 8px rgba(0,0,0,0.04)',
+                boxShadow: '0 10px 24px rgba(15, 23, 42, 0.08)',
             }}
           >
             <Box
@@ -102,7 +104,7 @@ export default function Hero() {
             <Box
               component="span"
               sx={{
-                background: 'linear-gradient(135deg, #7c3aed 0%, #ec4899 100%)',
+                background: 'linear-gradient(135deg, #ff6b3d 0%, #16c79a 100%)',
                 backgroundClip: 'text',
                 WebkitBackgroundClip: 'text',
                 WebkitTextFillColor: 'transparent',
@@ -147,11 +149,11 @@ export default function Hero() {
                 py: 1.5,
                 fontSize: '1rem',
                 borderRadius: 2,
-                background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
-                boxShadow: '0 4px 20px rgba(124, 58, 237, 0.3)',
+                background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
+                boxShadow: '0 14px 28px rgba(255, 107, 61, 0.32)',
                 '&:hover': {
-                  background: 'linear-gradient(135deg, #6d28d9 0%, #5b21b6 100%)',
-                  boxShadow: '0 6px 24px rgba(124, 58, 237, 0.4)',
+                  background: 'linear-gradient(135deg, #e5552b 0%, #cc4318 100%)',
+                  boxShadow: '0 16px 32px rgba(255, 107, 61, 0.38)',
                 },
               }}
             >

@@ -54,11 +54,13 @@ export default function Footer() {
     <Box
       component="footer"
       sx={{
-        bgcolor: '#1a1a2e',
-        color: 'white',
+        bgcolor: '#f8faff',
+        color: 'text.primary',
         pt: 8,
         pb: 4,
         mt: 'auto',
+        borderTop: '1px solid',
+        borderColor: 'divider',
       }}
     >
       <Container maxWidth="xl">
@@ -70,11 +72,12 @@ export default function Footer() {
                 width: 48,
                 height: 48,
                 borderRadius: 2,
-                background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+                background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
                 display: 'flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 mb: 2,
+                boxShadow: '0 10px 22px rgba(255, 107, 61, 0.28)',
               }}
             >
               <Box sx={{ fontSize: 24 }}>🤖</Box>
@@ -88,7 +91,7 @@ export default function Footer() {
             >
               NexusAI
             </Typography>
-            <Typography variant="body2" sx={{ color: 'grey.400', mb: 3, maxWidth: 300 }}>
+            <Typography variant="body2" sx={{ color: 'text.secondary', mb: 3, maxWidth: 300 }}>
               Your comprehensive directory for AI models. Compare, analyze, and find the perfect model for your use case.
             </Typography>
             <Box sx={{ display: 'flex', gap: 1 }}>
@@ -99,8 +102,8 @@ export default function Footer() {
                   aria-label={social.label}
                   size="small"
                   sx={{
-                    color: 'grey.400',
-                    '&:hover': { color: 'white', bgcolor: 'rgba(255,255,255,0.1)' },
+                    color: 'text.secondary',
+                    '&:hover': { color: 'primary.main', bgcolor: 'rgba(255,107,61,0.08)' },
                   }}
                 >
                   {social.icon}
@@ -111,7 +114,7 @@ export default function Footer() {
 
           {/* Links */}
           <Grid item xs={6} sm={3} md={2}>
-            <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 2, color: 'white' }}>
+            <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 2, color: 'text.primary' }}>
               {t('footer.product')}
             </Typography>
             <Box component="ul" sx={{ listStyle: 'none', p: 0, m: 0 }}>
@@ -120,10 +123,10 @@ export default function Footer() {
                   <Link
                     href={link.href}
                     sx={{
-                      color: 'grey.400',
+                      color: 'text.secondary',
                       textDecoration: 'none',
                       fontSize: '0.875rem',
-                      '&:hover': { color: 'white' },
+                      '&:hover': { color: 'primary.main' },
                     }}
                   >
                     {link.label}
@@ -134,7 +137,7 @@ export default function Footer() {
           </Grid>
 
           <Grid item xs={6} sm={3} md={2}>
-            <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 2, color: 'white' }}>
+            <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 2, color: 'text.primary' }}>
               {t('footer.resources')}
             </Typography>
             <Box component="ul" sx={{ listStyle: 'none', p: 0, m: 0 }}>
@@ -143,10 +146,10 @@ export default function Footer() {
                   <Link
                     href={link.href}
                     sx={{
-                      color: 'grey.400',
+                      color: 'text.secondary',
                       textDecoration: 'none',
                       fontSize: '0.875rem',
-                      '&:hover': { color: 'white' },
+                      '&:hover': { color: 'primary.main' },
                     }}
                   >
                     {link.label}
@@ -157,7 +160,7 @@ export default function Footer() {
           </Grid>
 
           <Grid item xs={6} sm={3} md={2}>
-            <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 2, color: 'white' }}>
+            <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 2, color: 'text.primary' }}>
               {t('footer.company')}
             </Typography>
             <Box component="ul" sx={{ listStyle: 'none', p: 0, m: 0 }}>
@@ -166,10 +169,10 @@ export default function Footer() {
                   <Link
                     href={link.href}
                     sx={{
-                      color: 'grey.400',
+                      color: 'text.secondary',
                       textDecoration: 'none',
                       fontSize: '0.875rem',
-                      '&:hover': { color: 'white' },
+                      '&:hover': { color: 'primary.main' },
                     }}
                   >
                     {link.label}
@@ -180,7 +183,7 @@ export default function Footer() {
           </Grid>
 
           <Grid item xs={6} sm={3} md={2}>
-            <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 2, color: 'white' }}>
+            <Typography variant="subtitle2" sx={{ fontWeight: 600, mb: 2, color: 'text.primary' }}>
               {t('footer.legal')}
             </Typography>
             <Box component="ul" sx={{ listStyle: 'none', p: 0, m: 0 }}>
@@ -189,10 +192,10 @@ export default function Footer() {
                   <Link
                     href={link.href}
                     sx={{
-                      color: 'grey.400',
+                      color: 'text.secondary',
                       textDecoration: 'none',
                       fontSize: '0.875rem',
-                      '&:hover': { color: 'white' },
+                      '&:hover': { color: 'primary.main' },
                     }}
                   >
                     {link.label}
@@ -213,13 +216,13 @@ export default function Footer() {
             mt: 6,
             pt: 4,
             borderTop: 1,
-            borderColor: 'rgba(255,255,255,0.1)',
+            borderColor: 'divider',
           }}
         >
-          <Typography variant="body2" sx={{ color: 'grey.400' }}>
+          <Typography variant="body2" sx={{ color: 'text.secondary' }}>
             {t('footer.copyright').replace('{year}', String(new Date().getFullYear()))}
           </Typography>
-          <Typography variant="body2" sx={{ color: 'grey.400' }}>
+          <Typography variant="body2" sx={{ color: 'text.secondary' }}>
             {t('footer.madeWith')}
           </Typography>
         </Box>

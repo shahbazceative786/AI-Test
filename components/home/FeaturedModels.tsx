@@ -1,6 +1,6 @@
 'use client';
 
-import { Box, Container, Grid, Chip } from '@mui/material';
+import { Box, Container, Grid, Chip, Paper } from '@mui/material';
 import { SectionTitle, ModelCard } from '@/components/ui';
 import { featuredModels, models } from '@/data';
 import { useState } from 'react';
@@ -18,7 +18,21 @@ export default function FeaturedModels() {
           subtitle="Discover the most powerful AI models from leading labs"
         />
 
-        <Box sx={{ mb: 4, display: 'flex', justifyContent: 'center', gap: 1 }}>
+        <Paper
+          elevation={0}
+          sx={{
+            mb: 4,
+            mx: 'auto',
+            width: 'fit-content',
+            display: 'flex',
+            gap: 1,
+            p: 0.75,
+            borderRadius: 99,
+            border: '1px solid',
+            borderColor: 'divider',
+            bgcolor: 'background.paper',
+          }}
+        >
           <Chip
             label="All"
             variant={showAll ? 'filled' : 'outlined'}
@@ -33,7 +47,7 @@ export default function FeaturedModels() {
             onClick={() => setShowAll(false)}
             clickable
           />
-        </Box>
+        </Paper>
 
         <Grid container spacing={3}>
           {displayedModels.map((model) => (

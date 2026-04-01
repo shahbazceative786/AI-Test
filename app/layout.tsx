@@ -16,7 +16,7 @@ export default function RootLayout({
       <head>
         <meta charSet="utf-8" />
         <meta name="viewport" content="width=device-width, initial-scale=1" />
-        <meta name="theme-color" content="#7c3aed" />
+        <meta name="theme-color" content="#ff6b3d" />
         <meta
           name="description"
           content="NexusAI - Your comprehensive directory for AI models. Compare pricing, features, and find the perfect model for your use case."
@@ -33,7 +33,7 @@ export default function RootLayout({
           <CssBaseline />
           <LanguageProvider>
             <NextNProgress
-              color="#7c3aed"
+              color="#ff6b3d"
               height={3}
               showSpinner={false}
             />
@@ -46,7 +46,7 @@ export default function RootLayout({
               }}
             >
               <Header />
-              <Box component="main" sx={{ flexGrow: 1 }}>
+              <Box component="main" className="slide-up-fade" sx={{ flexGrow: 1 }}>
                 {children}
               </Box>
               <Footer />

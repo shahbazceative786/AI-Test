@@ -14,7 +14,7 @@ export default function Stats() {
           variant="h2"
           sx={{
             fontWeight: 800,
-            background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+            background: 'linear-gradient(135deg, #ff6b3d 0%, #16c79a 100%)',
             backgroundClip: 'text',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',

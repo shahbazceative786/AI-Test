@@ -41,7 +41,7 @@ export default function Button({
           color: 'primary.contrastText',
           '&:hover': {
             bgcolor: 'primary.dark',
-            boxShadow: '0 4px 12px rgba(99, 102, 241, 0.4)',
+            boxShadow: '0 12px 24px rgba(255, 107, 61, 0.34)',
           },
         };
       case 'secondary':
@@ -50,7 +50,7 @@ export default function Button({
           color: 'secondary.contrastText',
           '&:hover': {
             bgcolor: 'secondary.dark',
-            boxShadow: '0 4px 12px rgba(236, 72, 153, 0.4)',
+            boxShadow: '0 12px 24px rgba(22, 199, 154, 0.3)',
           },
         };
       case 'ghost':
@@ -68,11 +68,11 @@ export default function Button({
         return {
           background: (theme: Theme) =>
             theme.palette.mode === 'light'
-              ? 'linear-gradient(135deg, #6366f1 0%, #ec4899 100%)'
-              : 'linear-gradient(135deg, #818cf8 0%, #f472b6 100%)',
+              ? 'linear-gradient(135deg, #ff6b3d 0%, #16c79a 100%)'
+              : 'linear-gradient(135deg, #ff8b66 0%, #16c79a 100%)',
           color: 'white',
           '&:hover': {
-            boxShadow: '0 4px 20px rgba(99, 102, 241, 0.5)',
+            boxShadow: '0 14px 28px rgba(255, 107, 61, 0.35)',
           },
         };
       default:

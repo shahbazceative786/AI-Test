@@ -216,12 +216,13 @@ export default function ChatArea() {
           width: 80,
           height: 80,
           borderRadius: 3,
-          background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+          background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
           display: 'flex',
           alignItems: 'center',
           justifyContent: 'center',
           mb: 3,
-          boxShadow: '0 8px 32px rgba(124, 58, 237, 0.3)',
+          boxShadow: '0 14px 30px rgba(255, 107, 61, 0.3)',
+          animation: 'floatSlow 5s ease-in-out infinite',
         }}
       >
         <Box sx={{ fontSize: 40 }}>🤖</Box>
@@ -277,7 +278,7 @@ export default function ChatArea() {
                 transition: 'all 0.2s ease',
                 '&:hover': {
                   borderColor: 'primary.main',
-                  boxShadow: '0 4px 12px rgba(124, 58, 237, 0.15)',
+                  boxShadow: '0 8px 18px rgba(255, 107, 61, 0.2)',
                 },
               }}
             >
@@ -368,7 +369,7 @@ export default function ChatArea() {
                             sx={{
                               cursor: 'pointer',
                               '&:hover': {
-                                bgcolor: 'primary.50',
+                                bgcolor: '#fff1ea',
                               },
                             }}
                           />

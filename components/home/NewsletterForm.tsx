@@ -83,7 +83,7 @@ export default function NewsletterForm() {
             borderRadius: 4,
             background: (theme) =>
               theme.palette.mode === 'light'
-                ? 'linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%)'
+                ? 'linear-gradient(135deg, #fff0e6 0%, #e8fff6 100%)'
                 : 'linear-gradient(135deg, #1e293b 0%, #334155 100%)',
           }}
         >

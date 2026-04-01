@@ -36,26 +36,26 @@ const getDesignTokens = (): ThemeOptions => {
     palette: {
       mode: 'light',
       primary: {
-        main: '#7c3aed',
-        light: '#a78bfa',
-        dark: '#6d28d9',
+        main: '#ff6b3d',
+        light: '#ff8b66',
+        dark: '#e5552b',
         contrastText: '#ffffff',
       },
       secondary: {
-        main: '#ec4899',
-        light: '#f472b6',
-        dark: '#db2777',
+        main: '#16c79a',
+        light: '#4edbb8',
+        dark: '#0fa77f',
         contrastText: '#ffffff',
       },
       background: {
-        default: '#fafbfc',
+        default: '#fffaf6',
         paper: '#ffffff',
       },
       text: {
-        primary: '#1a1a2e',
-        secondary: '#64748b',
+        primary: '#0f172a',
+        secondary: '#475569',
       },
-      divider: '#e2e8f0',
+      divider: '#f1dfd3',
       grey: {
         50: '#f8fafc',
         100: '#f1f5f9',
@@ -84,9 +84,9 @@ const getDesignTokens = (): ThemeOptions => {
         dark: '#d97706',
       },
       info: {
-        main: '#3b82f6',
-        light: '#60a5fa',
-        dark: '#2563eb',
+        main: '#14b8a6',
+        light: '#2dd4bf',
+        dark: '#0f766e',
       },
     },
     typography: {
@@ -137,7 +137,7 @@ const getDesignTokens = (): ThemeOptions => {
       },
     },
     shape: {
-      borderRadius: 16,
+      borderRadius: 18,
     },
     shadows,
     components: {
@@ -146,15 +146,17 @@ const getDesignTokens = (): ThemeOptions => {
           root: {
             textTransform: 'none',
             fontWeight: 600,
-            borderRadius: 12,
+            borderRadius: 14,
             padding: '12px 24px',
             fontSize: '0.9375rem',
-            transition: 'all 0.2s ease',
+            transition: 'transform 200ms ease, box-shadow 250ms ease, background-color 200ms ease',
+            willChange: 'transform',
           },
           contained: {
-            boxShadow: 'none',
+            boxShadow: '0 10px 22px rgba(255, 107, 61, 0.25)',
             '&:hover': {
-              boxShadow: '0 4px 12px rgba(124, 58, 237, 0.25)',
+              boxShadow: '0 14px 28px rgba(255, 107, 61, 0.34)',
+              transform: 'translateY(-1px)',
             },
           },
           outlined: {
@@ -168,13 +170,17 @@ const getDesignTokens = (): ThemeOptions => {
       MuiCard: {
         styleOverrides: {
           root: {
-            borderRadius: 16,
-            boxShadow: '0 1px 3px rgba(0, 0, 0, 0.05), 0 1px 2px rgba(0, 0, 0, 0.1)',
+            borderRadius: 20,
+            backgroundImage: 'linear-gradient(180deg, rgba(255,255,255,0.92) 0%, rgba(255,255,255,0.96) 100%)',
+            backdropFilter: 'blur(8px)',
+            boxShadow: '0 10px 30px rgba(15, 23, 42, 0.07)',
             border: '1px solid',
-            borderColor: 'rgba(0, 0, 0, 0.05)',
-            transition: 'all 0.3s ease',
+            borderColor: 'rgba(148, 163, 184, 0.2)',
+            transition: 'transform 280ms ease, box-shadow 320ms ease, border-color 200ms ease',
+            animation: 'slideUpFade 0.45s ease-out both',
+            willChange: 'transform',
             '&:hover': {
-              boxShadow: '0 12px 24px rgba(0, 0, 0, 0.08)',
+              boxShadow: '0 16px 38px rgba(15, 23, 42, 0.12)',
               transform: 'translateY(-4px)',
             },
           },
@@ -185,6 +191,10 @@ const getDesignTokens = (): ThemeOptions => {
           root: {
             fontWeight: 500,
             borderRadius: 8,
+            transition: 'transform 180ms ease, background-color 180ms ease',
+            '&:hover': {
+              transform: 'translateY(-1px)',
+            },
           },
         },
       },
@@ -195,10 +205,10 @@ const getDesignTokens = (): ThemeOptions => {
               borderRadius: 12,
               transition: 'all 0.2s ease',
               '&:hover': {
-                boxShadow: '0 0 0 3px rgba(124, 58, 237, 0.1)',
+                boxShadow: '0 0 0 3px rgba(255, 107, 61, 0.12)',
               },
               '&.Mui-focused': {
-                boxShadow: '0 0 0 3px rgba(124, 58, 237, 0.15)',
+                boxShadow: '0 0 0 3px rgba(255, 107, 61, 0.2)',
               },
             },
           },
@@ -208,8 +218,31 @@ const getDesignTokens = (): ThemeOptions => {
         styleOverrides: {
           root: {
             boxShadow: 'none',
+            backgroundImage: 'linear-gradient(180deg, rgba(255,255,255,0.9) 0%, rgba(255,255,255,0.8) 100%)',
+            backdropFilter: 'blur(10px)',
             borderBottom: '1px solid',
             borderColor: 'divider',
+          },
+        },
+      },
+      MuiPaper: {
+        styleOverrides: {
+          root: {
+            transition: 'transform 250ms ease, box-shadow 300ms ease',
+          },
+        },
+      },
+      MuiTab: {
+        styleOverrides: {
+          root: {
+            transition: 'all 220ms ease',
+          },
+        },
+      },
+      MuiMenu: {
+        styleOverrides: {
+          paper: {
+            animation: 'scaleIn 0.22s ease-out both',
           },
         },
       },
@@ -218,6 +251,7 @@ const getDesignTokens = (): ThemeOptions => {
           root: {
             paddingLeft: 24,
             paddingRight: 24,
+            animation: 'fadeIn 0.35s ease-out both',
             '@media (max-width:600px)': {
               paddingLeft: 16,
               paddingRight: 16,

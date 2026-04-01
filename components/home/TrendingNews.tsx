@@ -15,7 +15,7 @@ export default function TrendingNews() {
 
         <Grid container spacing={3}>
           {trendingNews.map((news) => (
-            <Grid item xs={12} sm={6} md={4} lg={2.4} key={news.id}>
+            <Grid item xs={12} sm={6} md={4} lg={3} key={news.id}>
               <NewsCard news={news} />
             </Grid>
           ))}

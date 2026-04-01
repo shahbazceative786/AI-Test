@@ -31,8 +31,8 @@ export default function ModelCard({ model }: ModelCardProps) {
           transform: 'translateY(-8px)',
           boxShadow: (theme) =>
             theme.palette.mode === 'light'
-              ? '0 20px 40px rgba(99, 102, 241, 0.15)'
-              : '0 20px 40px rgba(99, 102, 241, 0.3)',
+              ? '0 20px 40px rgba(255, 107, 61, 0.18)'
+              : '0 20px 40px rgba(255, 107, 61, 0.3)',
         },
       }}
     >

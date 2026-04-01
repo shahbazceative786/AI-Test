@@ -38,7 +38,7 @@ export default function SignUpPage() {
         display: 'flex',
         alignItems: 'center',
         justifyContent: 'center',
-        bgcolor: 'grey.50',
+        bgcolor: 'background.default',
         py: 4,
       }}
     >
@@ -59,11 +59,12 @@ export default function SignUpPage() {
                 width: 48,
                 height: 48,
                 borderRadius: 2,
-                background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+                background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
                 display: 'inline-flex',
                 alignItems: 'center',
                 justifyContent: 'center',
                 mb: 2,
+                boxShadow: '0 10px 22px rgba(255, 107, 61, 0.3)',
               }}
             >
               <Box sx={{ fontSize: 24 }}>🤖</Box>
@@ -199,10 +200,10 @@ export default function SignUpPage() {
               sx={{
                 py: 1.5,
                 borderRadius: 2,
-                background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
-                boxShadow: '0 2px 8px rgba(124, 58, 237, 0.25)',
+                background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
+                boxShadow: '0 12px 24px rgba(255, 107, 61, 0.3)',
                 '&:hover': {
-                  background: 'linear-gradient(135deg, #6d28d9 0%, #5b21b6 100%)',
+                  background: 'linear-gradient(135deg, #e5552b 0%, #cc4318 100%)',
                 },
                 '&:disabled': {
                   background: 'grey.300',

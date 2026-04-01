@@ -19,14 +19,16 @@ export default function ComparisonTable() {
             overflowX: 'auto',
             boxShadow: (theme) =>
               theme.palette.mode === 'light'
-                ? '0 4px 20px rgba(0,0,0,0.08)'
+                ? '0 16px 32px rgba(15,23,42,0.08)'
                 : '0 4px 20px rgba(0,0,0,0.4)',
             borderRadius: 3,
+            border: '1px solid',
+            borderColor: 'divider',
           }}
         >
           <Table sx={{ minWidth: 800 }}>
             <TableHead>
-              <TableRow sx={{ bgcolor: 'primary.main' }}>
+              <TableRow sx={{ bgcolor: '#ff6b3d' }}>
                 <TableCell sx={{ color: 'white', fontWeight: 600, fontSize: '0.95rem' }}>
                   Model
                 </TableCell>

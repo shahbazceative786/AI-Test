@@ -118,7 +118,7 @@ export default function AgentsPage() {
           sx={{
             fontWeight: 700,
             mb: 2,
-            background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 50%, #ec4899 100%)',
+            background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 50%, #16c79a 100%)',
             backgroundClip: 'text',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
@@ -137,7 +137,7 @@ export default function AgentsPage() {
             borderRadius: 2,
             px: 4,
             py: 1.5,
-            background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+            background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
           }}
         >
           {t('agents.createAgent')}
@@ -159,7 +159,7 @@ export default function AgentsPage() {
               minHeight: 48,
             },
             '& .Mui-selected': {
-              background: 'linear-gradient(135deg, rgba(124, 58, 237, 0.1) 0%, rgba(109, 40, 217, 0.1) 100%)',
+              background: 'linear-gradient(135deg, rgba(255, 107, 61, 0.12) 0%, rgba(22, 199, 154, 0.1) 100%)',
             },
           }}
         >
@@ -198,7 +198,7 @@ export default function AgentsPage() {
                     width: 64,
                     height: 64,
                     borderRadius: 3,
-                    background: 'linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%)',
+                    background: 'linear-gradient(135deg, #ffefe6 0%, #e8fff6 100%)',
                     display: 'flex',
                     alignItems: 'center',
                     justifyContent: 'center',
@@ -260,7 +260,7 @@ export default function AgentsPage() {
                     endIcon={<PlayArrowIcon />}
                     sx={{
                       borderRadius: 2,
-                      background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 100%)',
+                      background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 100%)',
                     }}
                   >
                     {t('agents.useAgent')}

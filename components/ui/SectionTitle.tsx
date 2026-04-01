@@ -14,7 +14,24 @@ export default function SectionTitle({
   align = 'center',
 }: SectionTitleProps) {
   return (
-    <Box sx={{ mb: 4 }}>
+    <Box sx={{ mb: 5 }}>
+      <Box sx={{ display: 'flex', justifyContent: align === 'center' ? 'center' : 'flex-start', mb: 1.5 }}>
+        <Box
+          sx={{
+            px: 1.5,
+            py: 0.5,
+            borderRadius: 99,
+            fontSize: '0.75rem',
+            fontWeight: 700,
+            letterSpacing: '0.04em',
+            color: 'primary.main',
+            bgcolor: 'rgba(255,107,61,0.1)',
+            border: '1px solid rgba(255,107,61,0.2)',
+          }}
+        >
+          CURATED
+        </Box>
+      </Box>
       <Typography
         variant="h2"
         align={align}
@@ -22,6 +39,7 @@ export default function SectionTitle({
           fontWeight: 700,
           fontSize: { xs: '2rem', md: '2.5rem' },
           mb: subtitle ? 2 : 0,
+          lineHeight: 1.2,
         }}
       >
         {title}

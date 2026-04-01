@@ -16,7 +16,7 @@ export default function FeatureCards() {
                 height: '100%',
                 background: (theme) =>
                   theme.palette.mode === 'light'
-                    ? 'linear-gradient(135deg, #667eea 0%, #764ba2 100%)'
+                    ? 'linear-gradient(135deg, #ff8b66 0%, #ff6b3d 100%)'
                     : 'linear-gradient(135deg, #312e81 0%, #4c1d95 100%)',
                 color: 'white',
               }}
@@ -84,7 +84,7 @@ export default function FeatureCards() {
                 height: '100%',
                 background: (theme) =>
                   theme.palette.mode === 'light'
-                    ? 'linear-gradient(135deg, #f093fb 0%, #f5576c 100%)'
+                    ? 'linear-gradient(135deg, #16c79a 0%, #0fa77f 100%)'
                     : 'linear-gradient(135deg, #4c1d95 0%, #7c2d12 100%)',
                 color: 'white',
               }}

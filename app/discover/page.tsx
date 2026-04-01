@@ -35,7 +35,7 @@ export default function DiscoverPage() {
           sx={{
             fontWeight: 700,
             mb: 2,
-            background: 'linear-gradient(135deg, #7c3aed 0%, #6d28d9 50%, #ec4899 100%)',
+            background: 'linear-gradient(135deg, #ff6b3d 0%, #e5552b 50%, #16c79a 100%)',
             backgroundClip: 'text',
             WebkitBackgroundClip: 'text',
             WebkitTextFillColor: 'transparent',
@@ -173,7 +173,7 @@ export default function DiscoverPage() {
               <Card
                 sx={{
                   height: '100%',
-                  background: 'linear-gradient(135deg, #f5f3ff 0%, #ede9fe 100%)',
+                  background: 'linear-gradient(135deg, #ffefe6 0%, #e8fff6 100%)',
                   border: '1px dashed',
                   borderColor: 'primary.light',
                 }}

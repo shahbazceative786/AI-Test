@@ -30,15 +30,12 @@ export default function UseCaseButtons() {
                 sx={{
                   cursor: 'pointer',
                   transition: 'all 0.3s ease-in-out',
-                  border: selectedUseCase === useCase.id ? 2 : 0,
-                  borderColor:
-                    selectedUseCase === useCase.id ? 'primary.main' : 'transparent',
+                  border: '1px solid',
+                  borderColor: selectedUseCase === useCase.id ? 'primary.main' : 'divider',
+                  bgcolor: selectedUseCase === useCase.id ? 'rgba(255,107,61,0.06)' : 'background.paper',
                   '&:hover': {
                     transform: 'translateY(-4px)',
-                    boxShadow: (theme) =>
-                      theme.palette.mode === 'light'
-                        ? '0 8px 24px rgba(0,0,0,0.1)'
-                        : '0 8px 24px rgba(0,0,0,0.4)',
+                    boxShadow: '0 14px 28px rgba(15,23,42,0.12)',
                   },
                 }}
                 onClick={() => handleUseCaseClick(useCase.id)}

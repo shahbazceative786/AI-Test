@@ -11,6 +11,10 @@ html,
 body {
   max-width: 100vw;
   overflow-x: hidden;
+  background: radial-gradient(circle at 10% -10%, #ffe7db 0%, transparent 35%),
+    radial-gradient(circle at 90% 0%, #dcfff3 0%, transparent 30%),
+    #fffaf6;
+  color: #0f172a;
 }
 
 /* Smooth scrolling */
@@ -20,7 +24,7 @@ html {
 
 /* Focus styles for accessibility */
 *:focus-visible {
-  outline: 2px solid #6366f1;
+  outline: 2px solid #ff6b3d;
   outline-offset: 2px;
 }
 
@@ -35,17 +39,17 @@ html {
 }
 
 ::-webkit-scrollbar-thumb {
-  background: #6366f1;
+  background: #ff8b66;
   border-radius: 4px;
 }
 
 ::-webkit-scrollbar-thumb:hover {
-  background: #4f46e5;
+  background: #ff6b3d;
 }
 
 /* Selection color */
 ::selection {
-  background: #6366f1;
+  background: #ff6b3d;
   color: white;
 }
 
@@ -61,16 +65,74 @@ html {
   }
 }
 
+@keyframes floatSlow {
+  0% { transform: translateY(0); }
+  50% { transform: translateY(-8px); }
+  100% { transform: translateY(0); }
+}
+
+@keyframes glowPulse {
+  0% { box-shadow: 0 8px 22px rgba(255, 107, 61, 0.2); }
+  50% { box-shadow: 0 12px 28px rgba(255, 107, 61, 0.32); }
+  100% { box-shadow: 0 8px 22px rgba(255, 107, 61, 0.2); }
+}
+
+@keyframes slideUpFade {
+  from {
+    opacity: 0;
+    transform: translateY(14px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes scaleIn {
+  from {
+    opacity: 0;
+    transform: scale(0.98);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
 .fade-in {
   animation: fadeIn 0.5s ease-out forwards;
 }
 
+.float-slow {
+  animation: floatSlow 5s ease-in-out infinite;
+}
+
+.slide-up-fade {
+  animation: slideUpFade 0.5s ease-out both;
+}
+
+.scale-in {
+  animation: scaleIn 0.35s ease-out both;
+}
+
 /* Gradient text utility */
 .gradient-text {
-  background: linear-gradient(135deg, #6366f1 0%, #ec4899 100%);
+  background: linear-gradient(135deg, #ff6b3d 0%, #16c79a 100%);
   -webkit-background-clip: text;
   -webkit-text-fill-color: transparent;
   background-clip: text;
+}
+
+/* Respect user motion preferences */
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
 }
 
 /* Print styles */

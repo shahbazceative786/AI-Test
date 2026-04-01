@@ -3,22 +3,22 @@ import { StatItem } from '@/types';
 export const stats: StatItem[] = [
   {
     label: 'AI Models',
-    value: 150,
+    value: 525,
     suffix: '+',
+  },
+  {
+    label: 'Builders',
+    value: 82,
+    suffix: 'K+',
   },
   {
     label: 'AI Labs',
-    value: 25,
-    suffix: '+',
+    value: 28,
+    suffix: '',
   },
   {
-    label: 'Comparisons',
-    value: 500,
-    suffix: '+',
-  },
-  {
-    label: 'Use Cases',
-    value: 50,
-    suffix: '+',
+    label: 'Avg Rating',
+    value: 4.8,
+    suffix: '⭐',
   },
 ];

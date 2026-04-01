@@ -10,6 +10,14 @@ export interface AIModel {
   image?: string;
   isNew?: boolean;
   isFeatured?: boolean;
+  rating?: number;
+  category?: 'language' | 'image' | 'video' | 'audio' | 'multimodal';
+  reviews?: number;
+  benchmark?: {
+    mmlu?: number;
+    humanEval?: number;
+    math?: number;
+  };
 }
 
 // AI Lab Types
@@ -20,6 +28,7 @@ export interface AILab {
   description: string;
   modelCount: number;
   website: string;
+  featuredModels?: string[];
 }
 
 // Comparison Table Types
@@ -135,4 +144,90 @@ export interface Pagination {
   totalPages: number;
   itemsPerPage: number;
   totalItems: number;
+}
+
+// Review Types
+export interface ModelReview {
+  id: string;
+  modelId: string;
+  userId: string;
+  userName: string;
+  rating: number;
+  title: string;
+  content: string;
+  pros: string[];
+  cons: string[];
+  verified: boolean;
+  createdAt: Date;
+  helpful: number;
+}
+
+// Agent Template Types
+export interface AgentTemplate {
+  id: string;
+  name: string;
+  description: string;
+  category: 'research' | 'customer-support' | 'code-review' | 'data-analysis' | 'content-writer';
+  icon: string;
+  features: string[];
+  steps: AgentStep[];
+  compatibleModels: string[];
+}
+
+export interface AgentStep {
+  id: string;
+  title: string;
+  description: string;
+  fields: AgentField[];
+}
+
+export interface AgentField {
+  id: string;
+  label: string;
+  type: 'text' | 'select' | 'multiselect' | 'textarea' | 'number';
+  options?: string[];
+  required: boolean;
+  placeholder?: string;
+}
+
+// Research Feed Types
+export interface ResearchArticle {
+  id: string;
+  title: string;
+  excerpt: string;
+  source: string;
+  url: string;
+  date: string;
+  category: 'release' | 'research' | 'breakthrough' | 'industry';
+  tags: string[];
+  imageUrl?: string;
+}
+
+// Prompt Template Types
+export interface PromptTemplate {
+  id: string;
+  name: string;
+  description: string;
+  category: string;
+  template: string;
+  variables: PromptVariable[];
+  modelId?: string;
+  examples: string[];
+}
+
+export interface PromptVariable {
+  name: string;
+  description: string;
+  defaultValue?: string;
+  required: boolean;
+}
+
+// Quick Action Types
+export interface QuickAction {
+  id: string;
+  title: string;
+  description: string;
+  icon: string;
+  href: string;
+  color: string;
 }
